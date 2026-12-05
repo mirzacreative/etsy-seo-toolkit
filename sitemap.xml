@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+          <loc>https://mirzacreative.github.io/etsy-seo-toolkit/etsy-seo-stationery-sellers.html</loc>
+          <lastmod>2026-12-05</lastmod>
+          <changefreq>weekly</changefreq>
+          <priority>0.8</priority>
+    </url>
 <url><loc>https://mirzacreative.github.io/etsy-seo-toolkit/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>https://mirzacreative.github.io/etsy-seo-toolkit/blog.html</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://mirzacreative.github.io/etsy-seo-toolkit/about.html</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
